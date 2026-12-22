@@ -1,0 +1,10 @@
+datasets:
+- ercot
+- era5_2018
+- mexico_city_bikes
+- favorita_transactions
+- bdg-2_fox
+- monash_covid_deaths
+- weatherbench_daily
+batch_size: 128
+seeds: [1, 7, 42]

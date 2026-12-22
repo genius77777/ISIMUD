@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.DS_Store
+__MACOSX/
+
+/datasets/
+/CTTP/
+/save/
+*.pth
+*.safetensors

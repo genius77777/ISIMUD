@@ -1,0 +1,22 @@
+datasets:
+- bdg-2_bear
+- bdg-2_rat
+- era5_2018
+- ercot
+- exchange_rate
+- favorita_transactions
+- hog
+- mexico_city_bikes
+- monash_electricity_hourly
+- monash_fred_md
+- monash_tourism_monthly
+- project_tycho
+- wind_power
+- monash_covid_deaths
+epochs: 20
+batch_size: 16
+learning_rate: 0.0001
+weight_decay: 0.000001
+generation_weight: 1.0
+captioning_weight: 0.5
+seed: 42
